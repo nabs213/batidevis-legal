@@ -234,6 +234,34 @@ h1, h2, h3, p, figure { margin: 0; }
 .actions .bouton-plein { padding: 16px 28px; }
 .actions .bouton-contour { padding: 15px 26px; }
 
+/* Badges officiels des boutiques, fichiers non modifiés. La hauteur visible
+   des deux badges est la même : l'image de Google Play a une marge
+   transparente de 29 px en haut et en bas sur 250 (badge visible : 192 px). */
+.boutiques {
+  --hauteur-badge: 58px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+}
+
+.badge-boutique {
+  display: block;
+  line-height: 0;
+  border-radius: 9px;
+}
+
+.badge-boutique img {
+  display: block;
+  height: var(--hauteur-badge);
+  width: auto;
+}
+
+.badge-google-play img {
+  height: calc(var(--hauteur-badge) * 250 / 192);
+  margin: calc(var(--hauteur-badge) * -29 / 192) 0;
+}
+
 .essai {
   font-size: 14px;
   color: var(--gris-discret);
@@ -477,6 +505,12 @@ h1, h2, h3, p, figure { margin: 0; }
 
 .pied-contenu a { overflow-wrap: anywhere; }
 
+.marques {
+  flex-basis: 100%;
+  font-size: 12px;
+  color: var(--gris-discret);
+}
+
 .pied nav {
   display: flex;
   flex-wrap: wrap;
@@ -509,6 +543,8 @@ h1, h2, h3, p, figure { margin: 0; }
   .presentation { font-size: 17px; }
 
   .actions .bouton { flex: 1 1 auto; }
+
+  .boutiques { --hauteur-badge: 48px; }
 
   .section { padding-top: 64px; padding-bottom: 64px; }
 
