@@ -1,0 +1,266 @@
+/* Page « Facture de situation ». Complète accueil.css, sans le modifier. */
+
+.guide .colonne {
+  max-width: 860px;
+  gap: 24px;
+}
+
+.guide p,
+.guide li {
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--gris);
+}
+
+.guide strong { color: var(--texte); font-weight: 600; }
+
+.guide h3 {
+  margin-top: 24px;
+  font-size: 24px;
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+.ouverture { padding: 48px var(--marge) 96px; }
+
+.guide h1 {
+  font-size: clamp(34px, 3vw + 22px, 60px);
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  text-wrap: balance;
+}
+
+.guide .chapeau {
+  font-size: clamp(18px, 0.6vw + 16px, 22px);
+  color: var(--texte-doux);
+}
+
+/* La règle de calcul */
+
+.regle {
+  margin-top: 24px;
+  padding: 32px;
+  border-radius: 20px;
+  background: var(--carte);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.regle h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--orange);
+}
+
+.guide .formule-calcul {
+  font-size: clamp(22px, 1.6vw + 14px, 32px);
+  line-height: 1.3;
+  font-weight: 800;
+  color: var(--texte);
+  text-wrap: balance;
+}
+
+.formule-calcul .ligne { display: block; }
+
+.guide h2 { text-wrap: balance; }
+
+/* Tableaux */
+
+.tableau {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+}
+
+.tableau th,
+.tableau td {
+  padding: 14px 12px;
+  text-align: right;
+  font-weight: 400;
+  border-bottom: 1px solid var(--bord);
+}
+
+.tableau th:first-child,
+.tableau td:first-child { text-align: left; padding-left: 0; }
+
+.tableau th:last-child,
+.tableau td:last-child { padding-right: 0; }
+
+.tableau td:last-child { white-space: nowrap; }
+
+.tableau thead th {
+  font-size: 14px;
+  color: var(--gris-discret);
+}
+
+.tableau tbody th { font-weight: 600; }
+
+.tableau tfoot th,
+.tableau tfoot td {
+  font-weight: 800;
+  border-bottom: 0;
+}
+
+/* Le chantier en une barre : 30 %, 35 %, 35 % */
+
+.barre {
+  display: grid;
+  grid-template-columns: 30fr 35fr 35fr;
+  gap: 4px;
+}
+
+.part {
+  position: relative;
+  min-width: 0;
+  padding: 16px 16px 14px;
+  color: var(--fond);
+  display: flex;
+  flex-direction: column;
+}
+
+.part-1 { background: #F57C1F; border-radius: 14px 0 0 14px; }
+.part-2 { background: #FF9A45; }
+.part-3 { background: #FFC48F; border-radius: 0 14px 14px 0; }
+
+.guide .part strong {
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 800;
+  color: var(--fond);
+}
+
+.part span { font-size: 15px; }
+
+.part em {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  padding-top: 6px;
+  font-style: normal;
+  font-size: 14px;
+  color: var(--gris);
+}
+
+.barre + .tableau { margin-top: 32px; }
+
+/* Conseils */
+
+.conseils {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.conseils li {
+  padding: 20px 0;
+  border-top: 1px solid var(--bord);
+}
+
+.conseils li:last-child { border-bottom: 1px solid var(--bord); }
+
+/* 2vis Go */
+
+.appli {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 48px 64px;
+}
+
+.appli-texte {
+  flex: 1 1 440px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.guide .message {
+  font-size: 22px;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--texte);
+}
+
+.guide .precisions { font-size: 14px; color: var(--gris-discret); }
+
+.appli-visuel { flex: 1 1 380px; min-width: 0; }
+
+.appli-visuel img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+.appli-visuel figcaption {
+  margin-top: 12px;
+  font-size: 14px;
+  color: var(--gris-discret);
+}
+
+.insecable { white-space: nowrap; }
+
+/* Téléphone : chaque facture devient un bloc */
+
+@media (max-width: 699px) {
+  .ouverture { padding: 24px var(--marge) 64px; }
+
+  .regle { padding: 24px; }
+  .guide .formule-calcul { font-size: clamp(16px, 4.9vw, 22px); }
+
+  .part { padding: 12px 10px; }
+  .guide .part strong { font-size: 18px; }
+  .part span { font-size: 13px; }
+
+  .appli-texte,
+  .appli-visuel { flex-basis: 100%; }
+
+  .tableau-factures thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .tableau-factures,
+  .tableau-factures tbody,
+  .tableau-factures tfoot,
+  .tableau-factures tr,
+  .tableau-factures th,
+  .tableau-factures td { display: block; }
+
+  .tableau-factures tr {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--bord);
+  }
+
+  .tableau-factures th,
+  .tableau-factures td {
+    padding: 4px 0;
+    border: 0;
+  }
+
+  .tableau-factures tbody th,
+  .tableau-factures tfoot th { font-size: 18px; }
+
+  .tableau-factures td {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .tableau-factures td::before {
+    content: attr(data-nom);
+    font-weight: 400;
+    color: var(--gris-discret);
+  }
+
+  .tableau-factures td.vide { display: none; }
+
+  .tableau-factures tfoot tr { border-bottom: 0; }
+}
