@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facture de situation : exemple avec un avenant</title>
+<meta name="description" content="Un devis de 1 600 € HT, un avenant, deux factures de situation et le solde : l'exemple chiffré complet, et le calcul à retenir pour ne rien facturer deux fois.">
+<meta name="theme-color" content="#141414">
+<link rel="canonical" href="https://www.2visgo.fr/facture-de-situation/">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/polices/poppins-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/polices/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/accueil.css">
+<link rel="stylesheet" href="/facture-de-situation/situation.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="2vis Go">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://www.2visgo.fr/facture-de-situation/">
+<meta property="og:title" content="Facture de situation : exemple avec un avenant">
+<meta property="og:description" content="Un devis de 1 600 € HT, un avenant, deux factures de situation et le solde, calculés pas à pas.">
+<meta property="og:image" content="https://www.2visgo.fr/images/banniere-facebook.png">
+</head>
+<body>
+<div class="site">
+
+<header class="entete">
+  <a class="marque" href="/">
+    <img src="/images/icone.webp" alt="" width="44" height="44">
+    <span>2vis <span class="orange">Go</span></span>
+  </a>
+  <nav class="menu" aria-label="Menu principal">
+    <a href="/#fonctions">Fonctions</a>
+    <a href="/#formules">Formules</a>
+    <a href="/#donnees">Vos données</a>
+  </nav>
+</header>
+
+<main class="guide">
+
+<section class="ouverture">
+  <div class="conteneur colonne">
+    <h1>Facture de situation : l'exemple complet, avec un avenant</h1>
+    <p class="chapeau">Sur un chantier qui dure, vous n'êtes pas obligé d'attendre la fin pour facturer. La facture de situation sert à ça : vous facturez ce qui est fait, au fur et à mesure.</p>
+    <div class="regle">
+      <h2>Le calcul à retenir</h2>
+      <p class="formule-calcul"><span class="ligne">Avancement total du chantier</span> <span class="ligne"><span class="orange">−</span> ce que vous avez déjà facturé</span></p>
+      <p>À chaque situation, vous repartez du chantier entier. Vous évitez ainsi de facturer deux fois la même chose, ou d'en oublier.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-sombre">
+  <div class="conteneur colonne">
+    <h2>L'exemple</h2>
+    <p>Vous carrelez le salon de Mme Exemple. Le devis signé est de <strong>1 600 € HT</strong>, avec une TVA à 10 %.</p>
+
+    <h3>En route, elle change d'avis</h3>
+    <p>Elle veut des plinthes, et un peu moins de carrelage. Vous lui faites signer un avenant avant de continuer :</p>
+    <table class="tableau tableau-avenant">
+      <thead><tr><th scope="col">L'avenant</th><th scope="col">HT</th></tr></thead>
+      <tbody>
+        <tr><td>En plus : pose de plinthes, 20 ml × 15 €</td><td>+ 300 €</td></tr>
+        <tr><td>En moins : fourniture de carrelage, 2 m² × 30 €</td><td>− 60 €</td></tr>
+      </tbody>
+      <tfoot><tr><th scope="row">Total de l'avenant</th><td>+ 240 €</td></tr></tfoot>
+    </table>
+    <p>Le montant du chantier passe à <strong>1 840 € HT</strong>. C'est lui qui sert pour toutes les factures suivantes, et non les 1 600 € du départ.</p>
+
+    <h3>Vous facturez en trois fois</h3>
+    <div class="barre" role="img" aria-label="Le chantier de 1 840 € HT en trois factures : 552 € à 30 % d'avancement, 644 € à 65 %, 644 € à 100 %.">
+      <div class="part part-1"><strong>552 €</strong><span>Situation 1</span><em>30 %</em></div>
+      <div class="part part-2"><strong>644 €</strong><span>Situation 2</span><em>65 %</em></div>
+      <div class="part part-3"><strong>644 €</strong><span>Solde</span><em>100 %</em></div>
+    </div>
+    <table class="tableau tableau-factures">
+      <thead><tr><th scope="col">Facture</th><th scope="col">Avancement total</th><th scope="col">Calcul</th><th scope="col">À facturer HT</th><th scope="col">TVA 10 %</th><th scope="col">TTC</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Situation 1</th><td data-nom="Avancement total">30 %</td><td data-nom="Calcul">552 − 0</td><td data-nom="À facturer HT"><strong>552,00 €</strong></td><td data-nom="TVA 10 %">55,20 €</td><td data-nom="TTC">607,20 €</td></tr>
+        <tr><th scope="row">Situation 2</th><td data-nom="Avancement total">65 %</td><td data-nom="Calcul">1 196 − 552</td><td data-nom="À facturer HT"><strong>644,00 €</strong></td><td data-nom="TVA 10 %">64,40 €</td><td data-nom="TTC">708,40 €</td></tr>
+        <tr><th scope="row">Solde</th><td data-nom="Avancement total">100 %</td><td data-nom="Calcul">1 840 − 1 196</td><td data-nom="À facturer HT"><strong>644,00 €</strong></td><td data-nom="TVA 10 %">64,40 €</td><td data-nom="TTC">708,40 €</td></tr>
+      </tbody>
+      <tfoot><tr><th scope="row">Total</th><td class="vide"></td><td class="vide"></td><td data-nom="À facturer HT">1 840,00 €</td><td data-nom="TVA 10 %">184,00 €</td><td data-nom="TTC">2 024,00 €</td></tr></tfoot>
+    </table>
+    <p>La vérification : le total des factures doit tomber pile sur le montant du chantier, avenant compris.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="conteneur colonne">
+    <h2>Avant de commencer, pensez à trois choses</h2>
+    <ul class="conseils">
+      <li><strong>Écrivez les situations dans le devis</strong> : combien, et à quel moment du chantier.</li>
+      <li><strong>Faites signer l'avenant avant les travaux en plus.</strong> Le devis signé vaut contrat (<a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2533">Service Public</a>).</li>
+      <li><strong>Pour les travaux, la TVA est due en général quand le client vous paie</strong>, sauf si vous avez choisi de la payer d'après les débits (<a href="https://entreprendre.service-public.gouv.fr/vosdroits/F31412">Service Public</a>). Vérifiez votre cas avec votre comptable.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section-sombre">
+  <div class="conteneur appli">
+    <div class="appli-texte">
+      <h2>Le faire avec 2vis Go</h2>
+      <p>2vis Go est une appli de devis et de factures pour les artisans du bâtiment. Vous faites l'avenant à partir du devis accepté, et il est repris dans vos factures suivantes. Vous tapez l'avancement total du chantier : l'appli déduit ce qui est déjà facturé et calcule le montant.</p>
+      <p class="message">Acomptes, avenants, situations, retenue de garantie : tout est compris, à 19,99 € par mois.</p>
+      <p>Les 3 premiers devis et les 3 premières factures sont gratuits, sans carte bancaire.</p>
+      <div class="boutiques">
+        <a class="badge-boutique" href="https://apps.apple.com/fr/app/2vis-go/id6843639335"><img src="/images/badge-app-store.svg" alt="Télécharger dans l'App Store" width="183" height="58"></a>
+        <a class="badge-boutique badge-google-play" href="https://play.google.com/store/apps/details?id=com.nabilitim.batidevis"><img src="/images/badge-google-play.png" alt="Disponible sur Google Play" width="195" height="76"></a>
+      </div>
+      <p>En vidéo : <a href="https://youtu.be/zlKfj2nmFhI">créer un avenant</a>, <a href="https://youtu.be/hvxIMepx9dE">faire une facture de situation</a> et <a href="https://www.youtube.com/playlist?list=PLTwkmXsdBIEM">tous les tutos</a>.</p>
+      <p class="precisions">2vis Go produit le fichier Factur-X, mais n'est pas une plateforme agréée.</p>
+    </div>
+    <figure class="appli-visuel">
+      <img src="/facture-de-situation/situation-2.png" alt="Facture de situation n° 2 faite avec 2vis Go : montant du marché 1 840 € HT, avancement total 65 % soit 1 196 €, déjà facturé 552 €, cette situation 644 € HT, 708,40 € TTC" width="1000" height="1118" loading="lazy" decoding="async">
+      <figcaption>La situation 2 de l'exemple, faite avec 2vis Go : <span class="insecable">1 196 − 552 = 644 € HT.</span> Données fictives.</figcaption>
+    </figure>
+  </div>
+</section>
+
+</main>
+
+<footer class="pied">
+  <div class="pied-contenu">
+    <p>2vis Go est édité par AppliDigital (Nabil ITIM, entrepreneur individuel). Contact : <a href="mailto:applidigital.pro@gmail.com">applidigital.pro@gmail.com</a></p>
+    <nav aria-label="Informations légales">
+      <a href="/cgv/">CGV</a>
+      <a href="/cgu/">CGU</a>
+      <a href="/confidentialite/">Confidentialité</a>
+      <a href="/mentions-legales/">Mentions légales</a>
+    </nav>
+    <p class="marques">Apple, le logo Apple et iPhone sont des marques d'Apple Inc., déposées aux États-Unis et dans d'autres pays. App Store est une marque de service d'Apple Inc. Google Play et le logo Google Play sont des marques de Google LLC.</p>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>
