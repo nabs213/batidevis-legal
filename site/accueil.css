@@ -267,6 +267,51 @@ h1, h2, h3, p, figure { margin: 0; }
   color: var(--gris-discret);
 }
 
+.tutos-accueil {
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tutos-accueil h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.tutos-accueil ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--bord);
+}
+
+.tutos-accueil li { border-bottom: 1px solid var(--bord); }
+
+.tutos-accueil li a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  min-height: 52px;
+  padding: 8px 0;
+  color: var(--texte);
+  text-decoration: none;
+}
+
+.tutos-accueil li a:hover { color: var(--orange-survol); }
+
+.tutos-accueil .duree {
+  flex: none;
+  color: var(--orange);
+  font-size: 14px;
+}
+
+.tutos-accueil p { color: var(--gris); }
+.tutos-accueil p a { color: var(--orange); }
+
+.sur-telephone { display: none; }
+
 .bandeau-visuel {
   display: flex;
   justify-content: center;
@@ -543,6 +588,19 @@ h1, h2, h3, p, figure { margin: 0; }
   .presentation { font-size: 17px; }
 
   .actions .bouton { flex: 1 1 auto; }
+
+  /* Sur téléphone, l'appli s'installe depuis la boutique : les badges passent
+     devant, l'appli web, prévue pour l'ordinateur, devient secondaire. */
+  .actions { flex-direction: column; align-items: flex-start; }
+  .actions .bouton-web {
+    order: 2;
+    padding: 10px 18px;
+    border: 1.5px solid var(--bord);
+    background: transparent;
+    color: var(--gris);
+    font-size: 15px;
+  }
+  .sur-telephone { display: inline; }
 
   .boutiques { --hauteur-badge: 48px; }
 
